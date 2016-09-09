@@ -1,0 +1,1 @@
+You make Banana Dough by putting Bananas in a star formation ( I can't get crafting and smelting pictures. If someone can help me with that, please contact me.) then to make Banana Bread, You smelt it. Then you eat it.
