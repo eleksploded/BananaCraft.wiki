@@ -1,2 +1,1 @@
-                      The Banana is the Building block of the entire BananaCraft mod. It can be obtained by smelting Banana
-                      Ore or by crafting it with 9 Banana Nuggets IN A SQUARE!
+The Banana is the Building block of the entire BananaCraft mod. It can be obtained by smelting Banana Ore or by crafting it with 9 Banana Nuggets IN A SQUARE!
