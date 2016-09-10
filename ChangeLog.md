@@ -8,6 +8,7 @@
 * Started work on Boss
 * Reviled Tier 3 (Corrupt Tier)
 * Somehow broke the mcmod.info file :)   
+* Changed Recipes
       
 ## Dev11
 * Added Banana Gun 
