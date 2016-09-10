@@ -1,1 +1,1 @@
-It is a Banana that is Gold. Just as simple as that. You can craft it By surrounding a Banana in Gold. it is that easy
+It is a Banana that is Gold. Just as simple as that. You can craft it By surrounding a Banana in Gold. It is that easy!
