@@ -2,7 +2,7 @@
 * Fixed Launch Issue (Related to broken mcmod.info file)   
        
 ## Dev12
-* LOADS of Fixes (Thanks to SpringTreep for helping me Test, e's the best :) )
+* LOADS of Fixes (Thanks to SpringTreep for helping me test, He's the best :) )
 * Banana Ingotizer
 * Banana/Awakened Banana Ingots (Replaced Armor Cores, Made with the Ingotizer)
 * Started work on Boss
