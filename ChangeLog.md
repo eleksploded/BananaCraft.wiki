@@ -1,14 +1,17 @@
 ## Dev12B
-* Fixed Launch Issue (Related to broken mcmod.info file)     
+* Fixed Launch Issue (Related to broken mcmod.info file)   
+       
 ## Dev12
 * LOADS of Fixes
 * Banana Ingotizer
 * Banana/Awakened Banana Ingots (Replaced Armor Cores, Made with the Ingotizer)
 * Started work on Boss
 * Reviled Tier 3 (Corrupt Tier)
-* Somehow broke the mcmod.info file :)    
+* Somehow broke the mcmod.info file :)   
+      
 ## Dev11
-* Added Banana Gun    
+* Added Banana Gun 
+        
 ## Dev10
 * Changed Banana Armor Protection
 * Changed Banana Armor Core recipe
@@ -18,42 +21,53 @@
 *
 * Added effect to Awakened Banana Armor
 * Added Awakened Banana Sword and Effects for It
-* Added Awakened Banana Pickaxe and Effects for It     
+* Added Awakened Banana Pickaxe and Effects for It   
+       
 ##  Dev9B
 * Added Recipes
 * Armor causes potion effect (Hopefully)    
+     
 ##  Dev9
 * Completed Banana Life Core (Somewhat :) )
 * Added Awakened Banana
 * Added Awakened Armor (No Recipe)
 * Added Awakened Block (No Recipe)    
+      
 ## Dev8
 * Added Banana Stairs
 * Changed Grass sounds to grass
 * Fixed Banana Pillar recipe     
+      
 ##  Dev7
 * Added Banana Slab/Double Slabs
 * Fixed Armor Tabs
 * Pillar Recipes
  
 * \* Stairs to come :)      
+      
 ## Dev6
 * Added Banana Pillar
-* Fixed Armor Recipes      
+* Fixed Armor Recipes     
+       
 ## Dev5B
 * Fixed Banana Grass texture
-* \* Update(9-10-16) I think this is when I actually broke it more     
+* \* Update(9-10-16) I think this is when I actually broke it more   
+       
 ## Dev5
 * Added Axe
 * Added Shovel
 * Added Hoe
 * Added Armor
-* Fixed mcmod.info file    
+* Fixed mcmod.info file 
+        
 ##  Dev4
 * Fixed block hardness     
+     
 ##  Dev3 
 * Fixed World Gen    
+     
 ##  Dev2
 * Fixed Recipes    
+     
 ##  Dev1
 * (I lost it, The original file and changelog :) )    
