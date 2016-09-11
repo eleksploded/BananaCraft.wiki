@@ -1,6 +1,6 @@
 ## Dev13
 * Tiered Banana Bombs
-* Fixed a small bug
+* Fixed a small bug with Ingotizer
 
 ## Dev12B
 * Fixed Launch Issue (Related to broken mcmod.info file)   
