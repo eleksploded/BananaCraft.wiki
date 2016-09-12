@@ -79,4 +79,4 @@
 * Fixed Recipes    
      
 ##  Dev1
-* (I lost it, The original file and changelog :) )    
+* (I did a stupid by losing it, The original file, and changelog :) )    
