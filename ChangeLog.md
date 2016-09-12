@@ -1,7 +1,10 @@
+## Dev13B
+* Fixed a server launching bug (Hopefully)     
+
 ## Dev13
 * Tiered Banana Bombs
 * Fixed a small bug with Ingotizer
-* Fixed mcmod.info (Again)
+* Fixed mcmod.info (Again)        
 
 ## Dev12B
 * Fixed Launch Issue (Related to broken mcmod.info file)   
