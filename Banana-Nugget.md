@@ -1,0 +1,1 @@
+Banana nuggets are dropped by Banana stone. They are used to make bananas and maybe more in the future.
