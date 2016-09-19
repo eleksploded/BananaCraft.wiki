@@ -1,4 +1,5 @@
 ## Items
+[Reinforced Banana] (https://github.com/pikachu923/BananaCraft/wiki/Reinforced-Banana)
 
 ## Tools
 
