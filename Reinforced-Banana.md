@@ -1,1 +1,1 @@
-made by crafting a banana with iron and stone. it is used to make the Tier 1 tools and the sword.
+Made by crafting a banana with iron and stone. It is used to make the Tier 1 tools and the sword.
