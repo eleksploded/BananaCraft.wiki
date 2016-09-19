@@ -1,0 +1,1 @@
+TIS AN AXE. you make it like a normal axe with reinforced bananas. it has an efficiency of 7 and has a durability of 700.
