@@ -1,1 +1,1 @@
-f
+the reinforced ingot is made by putting a reinforced banana in the ingotizer. you use it to make the tier 1 set of armor.
