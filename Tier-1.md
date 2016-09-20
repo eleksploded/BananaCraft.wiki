@@ -3,7 +3,8 @@
 [Reinforced Ingot] (https://github.com/pikachu923/BananaCraft/wiki/Reinforced-Ingot)
 ## Tools
 [Banana Axe](http://github.com/pikachu923/BananaCraft/wiki/Banana-Axe)              
-[Banana Pickaxe](http://github.com/pikachu923/BananaCraft/wiki/Banana-Pickaxe)             
+[Banana Pickaxe](http://github.com/pikachu923/BananaCraft/wiki/Banana-Pickaxe)     
+[Banana Hoe](https://github.com/pikachu923/BananaCraft/wiki/Banana-Hoe)  
 ## Combat
 
 ## Block
