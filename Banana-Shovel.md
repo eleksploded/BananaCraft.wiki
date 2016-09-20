@@ -1,0 +1,1 @@
+TIS A SHOVEL. You make it like a normal shovel, with reinforced Bananas. It has an efficiency of 7 and a durability of 700.
