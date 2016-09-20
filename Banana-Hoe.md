@@ -1,0 +1,1 @@
+TIS A HOE. It is made like a normal hoe with reinforced bananas. it has a efficiency of 7 and a durability of 700.
