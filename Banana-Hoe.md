@@ -1,1 +1,1 @@
-TIS A HOE. It is made like a normal hoe with reinforced bananas. it has a efficiency of 7 and a durability of 700.
+TIS A HOE. It is made like a normal hoe with [Reinforced Bananas](http://github.com/pikachu923/BananaCraft/wiki/Reinfored-Banana). What more do you want.
