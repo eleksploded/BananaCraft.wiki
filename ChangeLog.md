@@ -1,3 +1,11 @@
+## Dev14
+* Added Purifer (4 uses)
+* Added Corrupt Banana
+* Added Purified Banana
+* Some-what Finished Boss (Still no spawning method...)
+* UPDATED TEXTURES (Thanks to Chiefsam)
+* Added Regen Orb
+
 ## Dev13B
 * Fixed a server launching bug (Hopefully)     
 
