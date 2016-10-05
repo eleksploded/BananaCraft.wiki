@@ -1,8 +1,8 @@
 ## Items
 
-## Blocks
-
 ## Tools
 
 ## Combat
+
+## Blocks
 
