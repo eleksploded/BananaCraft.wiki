@@ -1,0 +1,1 @@
+It goes BOOM. this is the only tier 0 weapon and is made with gunpowder and bananas. It has a blast radius of ___
