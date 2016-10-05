@@ -1,0 +1,1 @@
+Stabby stabby. you craft this sword like a normal sword, and it 
