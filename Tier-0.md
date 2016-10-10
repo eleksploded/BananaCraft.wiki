@@ -12,4 +12,6 @@ Tier 0 is the materials and blocks you can obtain from early game without any ot
 [Banana Block](https://github.com/pikachu923/BananaCraft/wiki/Banana-Block)     
 [Banana Pillar](https://github.com/pikachu923/BananaCraft/wiki/Banana-Pillar)     
 [Banana Stair](https://github.com/pikachu923/BananaCraft/wiki/Banana-Stairs)      
-[Banana Slab](https://github.com/pikachu923/BananaCraft/wiki/Banana-Slabs)      
+[Banana Slab](https://github.com/pikachu923/BananaCraft/wiki/Banana-Slabs)    
+[Banana Ore](https://github.com/pikachu923/BananaCraft/wiki/Banana-Ore)       
+[Banana Stone](https://github.com/pikachu923/BananaCraft/wiki/Banana-Stone)         
