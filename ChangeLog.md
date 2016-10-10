@@ -1,3 +1,7 @@
+## Dev14B
+* Fixed Regeneration Orb
+* Fixed Ingotizer Hardness
+
 ## Dev14
 * Added Purifer (4 uses)
 * Added Corrupt Banana
