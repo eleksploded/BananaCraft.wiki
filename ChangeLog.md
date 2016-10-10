@@ -7,7 +7,7 @@
 * Fixed Regeneration Orb
 * Fixed Ingotizer Hardness
 
-## Dev14
+## Dev14 - Gem Update
 * Added Purifer (4 uses)
 * Added Corrupt Banana
 * Added Purified Banana
@@ -18,7 +18,7 @@
 ## Dev13B
 * Fixed a server launching bug (Hopefully)     
 
-## Dev13
+## Dev13 - MOAR BOMBS!
 * Tiered Banana Bombs
 * Fixed a small bug with Ingotizer
 * Fixed mcmod.info (Again)        
@@ -26,7 +26,7 @@
 ## Dev12B
 * Fixed Launch Issue (Related to broken mcmod.info file)   
        
-## Dev12
+## Dev12 - Corrupt Update
 * LOADS of Fixes (Thanks to SpringTreep for helping me test, He's the best :) )
 * Banana Ingotizer
 * Banana/Awakened Banana Ingots (Replaced Armor Cores, Made with the Ingotizer)
@@ -35,16 +35,15 @@
 * Somehow broke the mcmod.info file :)   
 * Changed Recipes
       
-## Dev11
+## Dev11 - Banana Gun
 * Added Banana Gun 
         
-## Dev10
+## Dev10 - More Awakened things
 * Changed Banana Armor Protection
 * Changed Banana Armor Core recipe
 * Weakened Banana Tools
 * Changed Awakened Armor Core recipe
 * Fixed Tier 1 Tool Recipes (Hopefully, I make stupid mistakes)
-*
 * Added effect to Awakened Banana Armor
 * Added Awakened Banana Sword and Effects for It
 * Added Awakened Banana Pickaxe and Effects for It   
@@ -53,25 +52,25 @@
 * Added Recipes
 * Armor causes potion effect (Hopefully)    
      
-##  Dev9
+##  Dev9 - Awakened Update
 * Completed Banana Life Core (Somewhat :) )
 * Added Awakened Banana
 * Added Awakened Armor (No Recipe)
 * Added Awakened Block (No Recipe)    
       
-## Dev8
+## Dev8 - Going up :)
 * Added Banana Stairs
 * Changed Grass sounds to grass
 * Fixed Banana Pillar recipe     
       
-##  Dev7
+##  Dev7 - Half an update
 * Added Banana Slab/Double Slabs
 * Fixed Armor Tabs
 * Pillar Recipes
  
 * \* Stairs to come :)      
       
-## Dev6
+## Dev6 - Pillars
 * Added Banana Pillar
 * Fixed Armor Recipes     
        
@@ -79,21 +78,21 @@
 * Fixed Banana Grass texture
 * \* Update(9-10-16) I think this is when I actually broke it more   
        
-## Dev5
+## Dev5 - Tools Everywhere
 * Added Axe
 * Added Shovel
 * Added Hoe
 * Added Armor
 * Fixed mcmod.info file 
         
-##  Dev4
+##  Dev4 - Hardness
 * Fixed block hardness     
      
-##  Dev3 
+##  Dev3 - WorldGen
 * Fixed World Gen    
      
-##  Dev2
+##  Dev2 - Recipes
 * Fixed Recipes    
      
-##  Dev1
+##  Dev1 - ???
 * (I did a stupid by losing it, The original file, and changelog :) )    
