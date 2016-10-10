@@ -1,3 +1,8 @@
+## Dev14C
+* A bit of a Gem overhaul
+* Added Tier 2 & 3 Regeneration Orbs
+* Gems now take durability damage
+
 ## Dev14B
 * Fixed Regeneration Orb
 * Fixed Ingotizer Hardness
