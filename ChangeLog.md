@@ -1,3 +1,7 @@
+## Dev15 - Biome Update
+* Banana Biome
+* Banana Creeper         
+
 ## Dev14C
 * A bit of a Gem overhaul
 * Added Tier 2 & 3 Regeneration Orbs
