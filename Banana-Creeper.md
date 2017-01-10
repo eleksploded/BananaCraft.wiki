@@ -1,0 +1,1 @@
+A yellow creeper that is found in the [Banana Biome](https://github.com/pikachu923/BananaCraft/wiki/Banana-Biome) and is not very common. It curently drops gunpowder, but it may be changed to Banana Bombs in the near future.
