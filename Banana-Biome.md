@@ -1,0 +1,1 @@
+This biome's surface is made completely out of Banana Grass Blocks and is the only place where the Banana Creeper spawns.
