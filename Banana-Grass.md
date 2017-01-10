@@ -1,0 +1,1 @@
+A currently glitched block that has yellow grass. Can be found in the [Banana Biome](https://github.com/pikachu923/BananaCraft/wiki/Banana-Biome) and curentally glitched so it is only breakable with a pickaxe and when broken without silk touch, stays the same.
