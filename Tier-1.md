@@ -10,6 +10,7 @@ This tier is for the items that are obtained through the Reinforced Banana. This
 [Banana Hoe](https://github.com/pikachu923/BananaCraft/wiki/Banana-Hoe)  
 [Banana Shovel](https://github.com/pikachu923/BananaCraft/wiki/Banana-Shovel)  
 ## Combat
+[Banana Sword](https://github.com/pikachu923/BananaCraft/wiki/Banana-Sword)
 
 ## Block
 [Ingotizer](https://github.com/pikachu923/BananaCraft/wiki/Ingotizer)
