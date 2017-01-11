@@ -1,1 +1,1 @@
-Stabby stabby. you craft this sword like a normal sword, and it 
+This is a Sword. It is made like a normal sword but with [Reinforced Bananas](https://github.com/pikachu923/BananaCraft/wiki/Reinforced-Banana). It is slightly better than Iron.
