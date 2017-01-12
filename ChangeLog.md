@@ -1,3 +1,7 @@
+## Dev15B
+* Fixed Banana Grass Breaking bug
+* Banana Grass now spreads
+
 ## Dev15 - Biome Update
 * Banana Biome
 * Banana Creeper         
