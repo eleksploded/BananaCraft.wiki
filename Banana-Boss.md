@@ -1,1 +1,1 @@
-A strange creature that is made of a ragged dark purple cloak with no visible face and floats around like a ghost. I will drop ___ cursed fragments upon death and is not currently spawnable
+A strange creature that is made of a ragged dark purple cloak with no visible face and floats around like a ghost. It will drop ___ cursed fragments upon death and is not currently spawnable
