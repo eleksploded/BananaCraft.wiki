@@ -1,3 +1,6 @@
+## Dev15C
+* Fixed a launch bug
+
 ## Dev15B
 * Fixed Banana Grass Breaking bug
 * Banana Grass now spreads
