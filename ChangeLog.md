@@ -1,3 +1,7 @@
+## Dev16 - World Crafting
+* Change the way Awakened Bananas are made (See the wiki page)
+* Added way to spawn the Boss! (Tier 3 accessible in survival!)
+
 ## Dev15C
 * Fixed a launch bug
 * Banana Grass no longer spreads
@@ -41,7 +45,7 @@
 ## Dev12 - Corrupt Update
 * LOADS of Fixes (Thanks to SpringTreep for helping me test, He's the best :) )
 * Banana Ingotizer
-* Banana/Awakened Banana Ingots (Replaced Armor Cores, Made with the Ingotizer)
+* Banana/Awakened Banana Ingots (Replaced Armor Cores, Armor made with the Ingotizer)
 * Started work on Boss
 * Reviled Tier 3 (Corrupt Tier)
 * Somehow broke the mcmod.info file :)   
