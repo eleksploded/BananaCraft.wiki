@@ -1,3 +1,7 @@
+## Dev16B
+* Fixed Spawned recipe
+* Fixed Biome Spawn Rate (It was way to high)
+
 ## Dev16 - World Crafting
 * Change the way Awakened Bananas are made (See the wiki page)
 * Added way to spawn the Boss! (Tier 3 accessible in survival!)
