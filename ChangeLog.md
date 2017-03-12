@@ -93,7 +93,7 @@
 * Fixed Armor Tabs
 * Pillar Recipes
  
-* \* Stairs to come :)      
+* _Stairs to come :)_      
       
 ## Dev6 - Pillars
 * Added Banana Pillar
