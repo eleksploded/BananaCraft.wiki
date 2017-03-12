@@ -1,5 +1,4 @@
-_Welcome to the Changelog, All notes are italicized, Every_
-
+_Welcome to the Changelog, All notes are italicized, Everything else in a change, Enjoy!_
 ## Dev16C
 * _This is the first sub-update thats not a bug fix!_
 * Added Banana Powder
