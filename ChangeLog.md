@@ -1,3 +1,8 @@
+## Dev16C
+* _This is the first sub-update thats not a bug fix!_
+* Added Banana Powder
+* Changed Banana Bombs recipes accordingly 
+
 ## Dev16B
 * Fixed Spawned recipe
 * Fixed Biome Spawn Rate (It was way to high)
