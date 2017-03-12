@@ -122,4 +122,4 @@ _Welcome to the Changelog, All notes are italicized, Every_
 * Fixed Recipes    
      
 ##  Dev1 - ???
-* (_I did a stupid by losing it, The original file, and changelog :) _)    
+* (_ I did a stupid by losing it, The original file, and changelog :) _)    
