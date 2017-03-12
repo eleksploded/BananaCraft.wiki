@@ -1,3 +1,5 @@
+_Welcome to the Changelog, All notes are italicized, Every_
+
 ## Dev16C
 * _This is the first sub-update thats not a bug fix!_
 * Added Banana Powder
@@ -5,11 +7,11 @@
 
 ## Dev16B
 * Fixed Spawned recipe
-* Fixed Biome Spawn Rate (It was way to high)
+* Fixed Biome Spawn Rate (_It was way to high_)
 
 ## Dev16 - World Crafting
-* Change the way Awakened Bananas are made (See the wiki page)
-* Added way to spawn the Boss! (Tier 3 accessible in survival!)
+* Change the way Awakened Bananas are made (_See the wiki page_)
+* Added way to spawn the Boss! (_Tier 3 accessible in survival!_)
 
 ## Dev15C
 * Fixed a launch bug
@@ -33,30 +35,30 @@
 * Fixed Ingotizer Hardness
 
 ## Dev14 - Gem Update
-* Added Purifer (4 uses)
+* Added Purifer (_4 uses_)
 * Added Corrupt Banana
 * Added Purified Banana
-* Some-what Finished Boss (Still no spawning method...)
-* UPDATED TEXTURES (Thanks to Chiefsam)
+* Some-what Finished Boss (_Still no spawning method..._)
+* UPDATED TEXTURES (_Thanks to Chiefsam_)
 * Added Regen Orb
 
 ## Dev13B
-* Fixed a server launching bug (Hopefully)     
+* Fixed a server launching bug (_Hopefully_)     
 
 ## Dev13 - MOAR BOMBS!
 * Tiered Banana Bombs
 * Fixed a small bug with Ingotizer
-* Fixed mcmod.info (Again)        
+* Fixed mcmod.info (_Again_)        
 
 ## Dev12B
-* Fixed Launch Issue (Related to broken mcmod.info file)   
+* Fixed Launch Issue (_Related to broken mcmod.info file_)   
        
 ## Dev12 - Corrupt Update
-* LOADS of Fixes (Thanks to SpringTreep for helping me test, He's the best :) )
+* LOADS of Fixes (_Thanks to SpringTreep for helping me test, He's the best :) _)
 * Banana Ingotizer
-* Banana/Awakened Banana Ingots (Replaced Armor Cores, Armor made with the Ingotizer)
+* Banana/Awakened Banana Ingots (_Replaced Armor Cores, Armor made with the Ingotizer_)
 * Started work on Boss
-* Reviled Tier 3 (Corrupt Tier)
+* Reviled Tier 3 (_Corrupt Tier_)
 * Somehow broke the mcmod.info file :)   
 * Changed Recipes
       
@@ -68,20 +70,20 @@
 * Changed Banana Armor Core recipe
 * Weakened Banana Tools
 * Changed Awakened Armor Core recipe
-* Fixed Tier 1 Tool Recipes (Hopefully, I make stupid mistakes)
+* Fixed Tier 1 Tool Recipes (_Hopefully, I make stupid mistakes_)
 * Added effect to Awakened Banana Armor
 * Added Awakened Banana Sword and Effects for It
 * Added Awakened Banana Pickaxe and Effects for It   
        
 ##  Dev9B
 * Added Recipes
-* Armor causes potion effect (Hopefully)    
+* Armor causes potion effect (_Hopefully_)    
      
 ##  Dev9 - Awakened Update
-* Completed Banana Life Core (Somewhat :) )
+* Completed Banana Life Core (_Somewhat :) _)
 * Added Awakened Banana
-* Added Awakened Armor (No Recipe)
-* Added Awakened Block (No Recipe)    
+* Added Awakened Armor (_No Recipe_)
+* Added Awakened Block (_No Recipe_)    
       
 ## Dev8 - Going up :)
 * Added Banana Stairs
@@ -101,7 +103,7 @@
        
 ## Dev5B
 * Fixed Banana Grass texture
-* \* Update(9-10-16) I think this is when I actually broke it more   
+* _Update(9-10-16) I think this is when I actually broke it more_   
        
 ## Dev5 - Tools Everywhere
 * Added Axe
@@ -120,4 +122,4 @@
 * Fixed Recipes    
      
 ##  Dev1 - ???
-* (I did a stupid by losing it, The original file, and changelog :) )    
+* (_I did a stupid by losing it, The original file, and changelog :) _)    
