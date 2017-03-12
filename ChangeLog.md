@@ -80,7 +80,7 @@ _Welcome to the Changelog, All notes are italicized, Every_
 * Armor causes potion effect (_Hopefully_)    
      
 ##  Dev9 - Awakened Update
-* Completed Banana Life Core (_Somewhat :)_)
+* Completed Banana Life Core (_Somewhat :)_ )
 * Added Awakened Banana
 * Added Awakened Armor (_No Recipe_)
 * Added Awakened Block (_No Recipe_)    
@@ -122,4 +122,4 @@ _Welcome to the Changelog, All notes are italicized, Every_
 * Fixed Recipes    
      
 ##  Dev1 - ???
-* (_I did a stupid by losing it, The original file, and changelog :)_)    
+* (_I did a stupid by losing it, The original file, and changelog :)_ )    
