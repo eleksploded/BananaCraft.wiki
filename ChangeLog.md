@@ -9,7 +9,7 @@ _Welcome to the Changelog, All notes are italicized, Everything else in a change
 * Fixed Biome Spawn Rate (_It was way to high_)
 
 ## Dev16 - World Crafting
-* Change the way Awakened Bananas are made (_See the wiki page_)
+* Change the way Awakened Bananas are made (_See the [wiki](https://github.com/pikachu923/BananaCraft/wiki/Awakened-Banana) page_)
 * Added way to spawn the Boss! (_Tier 3 accessible in survival!_)
 
 ## Dev15C
