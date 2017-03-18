@@ -9,7 +9,7 @@ _Welcome to the Changelog, All notes are italicized, Everything else in a change
 * Changed Banana Bombs recipes accordingly 
 
 ## Dev16B
-* Fixed Spawned recipe
+* Fixed Spawner recipe
 * Fixed Biome Spawn Rate (_It was way to high_)
 
 ## Dev16 - World Crafting
