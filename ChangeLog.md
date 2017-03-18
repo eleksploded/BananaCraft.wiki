@@ -1,4 +1,8 @@
 _Welcome to the Changelog, All notes are italicized, Everything else in a change, Enjoy!_
+## Dev17 - Corrupt Tools
+* Corrupt Tools (Sword, Pickaxe, Axe, Shovel, and Hoe)
+* Corrupt Armor
+
 ## Dev16C
 * _This is the first sub-update thats not a bug fix!_
 * Added Banana Powder
