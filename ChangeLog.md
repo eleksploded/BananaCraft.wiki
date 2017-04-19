@@ -1,4 +1,10 @@
 _Welcome to the Changelog, All notes are italicized, Everything else in a change, Enjoy!_
+## Dev18 - More Gems
+* Water Gem _(Water Breathing)_
+* Fire Gem _(Fire Resistance)_
+* Strength Gem _(Strength)_
+* Jump Gem _(Jump Boost)_
+
 ## Dev17 - Corrupt Tools
 * Corrupt Tools (Sword, Pickaxe, Axe, Shovel, and Hoe)
 * Corrupt Armor
