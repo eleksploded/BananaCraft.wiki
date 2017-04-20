@@ -1,1 +1,1 @@
-A strange creature that is made of a ragged dark purple cloak with no visible face and floats around like a ghost. It will drop ___ cursed fragments upon death and is not currently spawnable
+A strange creature that is made of a ragged dark purple cloak with no visible face and floats around like a ghost. It will drop 1-3 cursed fragments upon death (Affected by looting) and is spawned by stacking 2 Awakened Banana Blocks on top of each other and hitting the bottom block with a Banana Life Core.
