@@ -1,4 +1,7 @@
 _Welcome to the Changelog, All notes are italicized, Everything else is a change, Enjoy!_
+## Dev18B
+* Fixed Corrupt tools and armor recipes
+
 ## Dev18 - More Gems
 * Water Gem _(Water Breathing)_
 * Fire Gem _(Fire Resistance)_
