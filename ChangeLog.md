@@ -1,4 +1,9 @@
 _Welcome to the Changelog, All notes are italicized, Everything else is a change, Enjoy!_
+## Dev19 - Ultimate Gem
+* Added the ultimate Gem
+* Fixed Dev18's Gems Recipes
+* Moved gem into their own creative tab
+
 ## Dev18B
 * Fixed Corrupt tools and armor recipes
 
