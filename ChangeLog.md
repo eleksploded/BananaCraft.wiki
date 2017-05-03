@@ -1,4 +1,4 @@
-_Welcome to the Changelog, All notes are italicized, Everything else is a change, Enjoy!_
+_Welcome to the Changelog, All notes are italicized, Enjoy!_
 ## Dev19 - Ultimate Gem
 * Added the Ultimate Gem
 * Fixed Dev18's Gems Recipes
