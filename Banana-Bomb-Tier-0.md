@@ -1,1 +1,1 @@
-It goes BOOM. this is the only tier 0 weapon and is made with gunpowder and bananas. It has a blast radius of ___
+Due to an injection of water laced with gunpowder into the skin of the Banana, it explodes on impact. this is the only tier 0 weapon and is made with gunpowder and bananas. It has a blast radius of ___
