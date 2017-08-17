@@ -20,3 +20,4 @@ This tier is for the items that are obtained through the Reinforced Banana. This
 [Jump Orb]
 [Water Orb]
 [Fire Orb]
+[Mining Orb]
