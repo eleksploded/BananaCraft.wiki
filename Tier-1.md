@@ -15,9 +15,9 @@ This tier is for the items that are obtained through the Reinforced Banana. This
 ## Block
 [Ingotizer](https://github.com/pikachu923/BananaCraft/wiki/Ingotizer)
 ## Orbs
-[Regeneration Orb](https://github.com/pikachu923/BananaCraft/wiki/Regeneration-Orb)
-[Strength Orb](https://github.com/pikachu923/BananaCraft/wiki/Strength-Orb)
-[Jump Orb]
-[Water Orb]
-[Fire Orb]
-[Mining Orb]
+[Regeneration Orb](https://github.com/pikachu923/BananaCraft/wiki/Regeneration-Orb)  
+[Strength Orb](https://github.com/pikachu923/BananaCraft/wiki/Strength-Orb)  
+[Jump Orb](https://github.com/pikachu923/BananaCraft/wiki/Jump-Orb)  
+[Water Orb](https://github.com/pikachu923/BananaCraft/wiki/Water-Orb)  
+[Fire Orb](https://github.com/pikachu923/BananaCraft/wiki/Fire-Orb)  
+[Mining Orb](https://github.com/pikachu923/BananaCraft/wiki/Mining-Orb)  
