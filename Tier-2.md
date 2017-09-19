@@ -2,10 +2,14 @@ Tier 2, Also known as the Awakened Tier, is the first tier better than diamond. 
 ## Items 
 [Awakened Banana](https://github.com/pikachu923/BananaCraft/wiki/Awakened-Banana)      
 [Awakened Block](https://github.com/pikachu923/BananaCraft/wiki/Awakened-Block)      
-## Tools
-
-## Combat
-
+## Tools  
+[Awakened Hoe]()  
+[Awakened Axe]()  
+[Awakened Picaxe]()  
+[Awakened Shovel]()  
+## Combat  
+[Awakened Sword]()  
+[Tier 2 Banana Bomb]()
 ## Blocks
 
 ## Orbs
