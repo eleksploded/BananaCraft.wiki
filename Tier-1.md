@@ -11,7 +11,7 @@ This tier is for the items that are obtained through the Reinforced Banana. This
 [Banana Shovel](https://github.com/pikachu923/BananaCraft/wiki/Banana-Shovel)  
 ## Combat
 [Banana Sword](https://github.com/pikachu923/BananaCraft/wiki/Banana-Sword)
-
+[Banana Bomb Tier 1](https://github.com/pikachu923/BananaCraft/wiki/Banana-Bomb-Tier-1)
 ## Block
 [Ingotizer](https://github.com/pikachu923/BananaCraft/wiki/Ingotizer)
 ## Orbs
