@@ -9,7 +9,7 @@ Tier 2, Also known as the Awakened Tier, is the first tier better than diamond. 
 [Awakened Shovel]()  
 ## Combat  
 [Awakened Sword]()  
-[Tier 2 Banana Bomb]()
+[Banana Bomb Tier 2]()
 ## Blocks
 
 ## Orbs
