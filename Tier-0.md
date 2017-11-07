@@ -6,7 +6,7 @@ Tier 0 is the materials and blocks you can obtain from early game without any ot
 [Banana Dough and Bread](https://github.com/pikachu923/BananaCraft/wiki/Banana-Dough,--Banana-Bread)       
 [Golden Banana](https://github.com/pikachu923/BananaCraft/wiki/Golden-Banana)      
 [Banana](https://github.com/pikachu923/BananaCraft/wiki/Banana)  
-## Weapons  
+## Combat  
 [Banana Bomb Tier 0](https://github.com/pikachu923/BananaCraft/wiki/Banana-Bomb-Tier-0)  
 ## Blocks
 [Banana Block](https://github.com/pikachu923/BananaCraft/wiki/Banana-Block)     
