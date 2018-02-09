@@ -7,7 +7,7 @@ Other Stuff is the stuff that doesn't fall into any of the other Banana Craft ti
 [Golden Banana](https://github.com/pikachu923/BananaCraft/wiki/Golden-Banana)      
 [Banana](https://github.com/pikachu923/BananaCraft/wiki/Banana)  
 ## Combat  
-[Banana Bomb Tier 0](https://github.com/pikachu923/BananaCraft/wiki/Banana-Bomb-Tier-0)  
+[Banana Bomb](https://github.com/pikachu923/BananaCraft/wiki/Banana-Bomb)  
 ## Blocks
 [Banana Block](https://github.com/pikachu923/BananaCraft/wiki/Banana-Block)     
 [Banana Pillar](https://github.com/pikachu923/BananaCraft/wiki/Banana-Pillar)     
