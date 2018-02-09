@@ -1,4 +1,4 @@
-Tier 0 is the materials and blocks you can obtain from early game without any other BananaCraft materials.    
+Other Stuff is the stuff that doesn't fall into any of the other Banana Craft tiers.    
 ## Items
 [Banana Nugget](https://github.com/pikachu923/BananaCraft/wiki/Banana-Nugget)     
 
