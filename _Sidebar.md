@@ -1,6 +1,6 @@
 **[Home](https://github.com/pikachu923/BananaCraft/wiki/Home)**      
 **[ChangeLog](https://github.com/pikachu923/BananaCraft/wiki/ChangeLog)**    
-**[Tier 0](https://github.com/pikachu923/BananaCraft/wiki/Tier-0)**      
+**[Other Stuff](https://github.com/pikachu923/BananaCraft/wiki/Other-Stuff)**      
 **[Tier 1](https://github.com/pikachu923/BananaCraft/wiki/Tier-1)**      
 **[Tier 2](https://github.com/pikachu923/BananaCraft/wiki/Tier-2)**      
 **[Tier 3](https://github.com/pikachu923/BananaCraft/wiki/Tier-3)**       
