@@ -20,5 +20,5 @@ Tier 0 is the materials and blocks you can obtain from early game without any ot
 ## Mobs
 [Banana Creeper](https://github.com/pikachu923/BananaCraft/wiki/Banana-Creeper)
 
-## Other 
+## Biomes 
 [Banana Biome](https://github.com/pikachu923/BananaCraft/wiki/Banana-Biome)
