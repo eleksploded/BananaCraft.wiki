@@ -1,1 +1,1 @@
-The Regeneration Orb constantly gives you Regeneration II and lasts for 2 seconds once removed from your inventory. it degenerates at about 1 durability every 10 seconds, and has 300 durability.
+The first of two orbs for fighters. The Regeneration Orb constantly gives you Regeneration II and lasts for 2 seconds once removed from your inventory. it degenerates at about 1 durability every 10 seconds, and has 300 durability.
