@@ -13,12 +13,12 @@ Other Stuff is the stuff that doesn't fall into any of the other Banana Craft ti
 [Banana Pillar](https://github.com/pikachu923/BananaCraft/wiki/Banana-Pillar)     
 [Banana Stair](https://github.com/pikachu923/BananaCraft/wiki/Banana-Stairs)      
 [Banana Slab](https://github.com/pikachu923/BananaCraft/wiki/Banana-Slabs)    
-[Banana Ore](https://github.com/pikachu923/BananaCraft/wiki/Banana-Ore)       
-[Banana Stone](https://github.com/pikachu923/BananaCraft/wiki/Banana-Stone)       
 [Banana Grass](https://github.com/pikachu923/BananaCraft/wiki/Banana-Grass)
 
 ## Mobs
 [Banana Creeper](https://github.com/pikachu923/BananaCraft/wiki/Banana-Creeper)
 
-## Biomes 
-[Banana Biome](https://github.com/pikachu923/BananaCraft/wiki/Banana-Biome)
+## World Gen 
+[Banana Biome](https://github.com/pikachu923/BananaCraft/wiki/Banana-Biome)  
+[Banana Stone](https://github.com/pikachu923/BananaCraft/wiki/Banana-Stone)    [Banana Ore](https://github.com/pikachu923/BananaCraft/wiki/Banana-Ore)       
+      
