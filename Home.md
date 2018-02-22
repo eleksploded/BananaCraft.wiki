@@ -4,4 +4,4 @@ This wiki is maintained by SpringTreep. Email him if you need help with the wiki
         
 Sorry that the Wiki is not completely up-to-date. Spring Treep is working to fix that.               
 
-Banana craft currently only supports 7.10, but future plans might be to make more current versions
+BananaCraft currently only supports 1.7.10 and is being ported to 1.10.2, but plans are subject to change in the future. 
