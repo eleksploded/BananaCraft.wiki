@@ -1,5 +1,5 @@
 _Welcome to the Changelog, All notes are italicized, Enjoy!_ .       
-## Dev20 - Just Leaf - I just Spruced it up
+## Dev20 - **Spruce**ing up the Biome
 * Added Banana Trees _(If the horrible puns didn't make it obvious)_
 * New Grass Textures _(Thx IAmAnAvacado for all textures of this update)_
 * Added Banana Dirt _(For the bottom of the Banana Biome)_
