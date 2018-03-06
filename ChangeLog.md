@@ -1,6 +1,11 @@
-_Welcome to the Changelog, All notes are italicized, Enjoy!_ .       
+_Welcome to the Changelog, All notes are italicized, Enjoy!_          
+## Dev20B
+* _It was only a matter of time..._
+* Fixed sounds for Banana Logs, Planks, and Saplings
+* Remembered to update the mcmod.info
+
 ## Dev20 - _Spruce-ing_ up the Biome
-* _I going to say that this is now Beta, Releaces will come with Tier 3's completion_
+* _I going to say that this is now Beta, Releases will come with Tier 3's completion_
 * Added Banana Trees _(If the horrible puns didn't make it obvious)_
 * New Grass Textures _(Thx IAmAnAvacado for all textures of this update)_
 * Added Banana Dirt _(For the bottom of the Banana Biome)_
