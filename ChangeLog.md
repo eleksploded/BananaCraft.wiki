@@ -1,4 +1,8 @@
 _Welcome to the Changelog, All notes are italicized, Enjoy!_          
+## Dev20C
+* Fixed a crash with Banana Grass
+* Can now hoe Banana Grass and Dirt
+
 ## Dev20B
 * _It was only a matter of time..._
 * Fixed sounds for Banana Logs, Planks, and Saplings
