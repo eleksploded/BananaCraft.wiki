@@ -21,5 +21,7 @@ Other Stuff is the stuff that doesn't fall into any of the other Banana Craft ti
 ## World Gen 
 [Banana Biome](https://github.com/pikachu923/BananaCraft/wiki/Banana-Biome)  
 [Banana Stone](https://github.com/pikachu923/BananaCraft/wiki/Banana-Stone)          
-  [Banana Ore](https://github.com/pikachu923/BananaCraft/wiki/Banana-Ore)       
+  [Banana Ore](https://github.com/pikachu923/BananaCraft/wiki/Banana-Ore)    
+[Banana Trees](https://github.com/pikachu923/BananaCraft/wiki/Banana-Trees)
+   
       
