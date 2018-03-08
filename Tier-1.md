@@ -5,15 +5,18 @@ This tier is for the items that are obtained through the Reinforced Banana. This
 [Banana Life Core](https://github.com/pikachu923/BananaCraft/wiki/Banana-Life-Core)
 
 ## Tools
-[Banana Axe](http://github.com/pikachu923/BananaCraft/wiki/Banana-Axe)              
-[Banana Pickaxe](http://github.com/pikachu923/BananaCraft/wiki/Banana-Pickaxe)     
-[Banana Hoe](https://github.com/pikachu923/BananaCraft/wiki/Banana-Hoe)  
+[Banana Pickaxe](http://github.com/pikachu923/BananaCraft/wiki/Banana-Pickaxe) 
+[Banana Axe](http://github.com/pikachu923/BananaCraft/wiki/Banana-Axe)                
 [Banana Shovel](https://github.com/pikachu923/BananaCraft/wiki/Banana-Shovel)  
+[Banana Hoe](https://github.com/pikachu923/BananaCraft/wiki/Banana-Hoe)  
+
 ## Combat
 [Banana Sword](https://github.com/pikachu923/BananaCraft/wiki/Banana-Sword)  
 [Banana Bomb Tier 1](https://github.com/pikachu923/BananaCraft/wiki/Banana-Bomb-Tier-1)
+
 ## Block
 [Ingotizer](https://github.com/pikachu923/BananaCraft/wiki/Ingotizer)
+
 ## Orbs
 [Regeneration Orb](https://github.com/pikachu923/BananaCraft/wiki/Regeneration-Orb)  
 [Strength Orb](https://github.com/pikachu923/BananaCraft/wiki/Strength-Orb)  
