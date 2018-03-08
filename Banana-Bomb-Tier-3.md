@@ -1,1 +1,1 @@
-Due to an injection of water laced with a high amount of (_Currently N/A_) into the skin of the Banana, it combines the water with the potassium of the banana on impact, causing it to explode. It is made with (_N/A_). In other words _it does a boom_.
+Due to an injection of water laced with a high amount of (_currently N/A_) into the skin of the Banana, it combines the water with the potassium of the banana on impact, causing it to explode. It is made with (_N/A_). In other words _it does a boom_.
