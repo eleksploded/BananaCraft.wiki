@@ -4,7 +4,7 @@ _Welcome to the Changelog, All notes are italicized, Enjoy!_
 * Fixed the drops of leaves _(That might of been in Dev20C, not sure)_
 * Updated a few textures _(Thx to IAmAnAvacado)_
 * Added Corrupt Block
-* Removed recipes for Purifier & Purified Banana _(In prep for Dev21)_
+* Removed recipes for Purifier & Purified Banana _(In prep for Dev21)_ _(So just wait a bit)_
 
 ## Dev20C
 * Fixed a crash with Banana Grass
