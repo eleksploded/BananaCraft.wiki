@@ -3,6 +3,7 @@
 ## Tools
 
 ## Combat
+[Banana Bomb Tier 3] (https://github.com/pikachu923/BananaCraft/wiki/Banana-Bomb-Tier_3)
 
 ## Blocks
 
