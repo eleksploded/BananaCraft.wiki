@@ -5,7 +5,7 @@ This tier is for the items that are obtained through the Reinforced Banana. This
 [Banana Life Core](https://github.com/pikachu923/BananaCraft/wiki/Banana-Life-Core)
 
 ## Tools
-[Banana Pickaxe](http://github.com/pikachu923/BananaCraft/wiki/Banana-Pickaxe) 
+[Banana Pickaxe](http://github.com/pikachu923/BananaCraft/wiki/Banana-Pickaxe)                              
 [Banana Axe](http://github.com/pikachu923/BananaCraft/wiki/Banana-Axe)                
 [Banana Shovel](https://github.com/pikachu923/BananaCraft/wiki/Banana-Shovel)  
 [Banana Hoe](https://github.com/pikachu923/BananaCraft/wiki/Banana-Hoe)  
