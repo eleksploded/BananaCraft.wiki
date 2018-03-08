@@ -1,1 +1,1 @@
-Due to an injection of water laced with a high amount of gunpowder into the skin of the Banana, it combines the water with the potassium of the banana on impact, causing it to explode. This is the only _technically_ tier 0 weapon and is made with gunpowder and bananas. It has a blast radius of _ALOT_.
+The skin of the banana is injected with water that has been laced with (_item unavailable_). On impact the water mixes with the potassium of the banana, causing it to explode. In other words _it does a boom_.
