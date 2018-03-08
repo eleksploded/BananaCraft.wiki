@@ -1,1 +1,1 @@
-TIS AN AXE. you make it like a normal axe with [Reinforced Bananas](https://github.com/pikachu923/BananaCraft/wiki/Reinforced-Banana). it has an efficiency of 7 and has a durability of 700.
+TIS AN AXE. You make it like a normal axe with [Reinforced Bananas](https://github.com/pikachu923/BananaCraft/wiki/Reinforced-Banana). it has an efficiency of 7 and has a durability of 700.
