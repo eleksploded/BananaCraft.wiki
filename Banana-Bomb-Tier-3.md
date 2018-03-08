@@ -1,1 +1,1 @@
-Its a bomb.
+Due to an injection of water laced with a high amount of banana powder into the skin of the Banana, it combines the water with the potassium of the banana on impact, causing it to explode. Ii is made with (_Currently N/A_). In other words it does a boom.
