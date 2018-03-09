@@ -1,3 +1,3 @@
-Due to an injection of water laced with a low amount of nitroglycerine into the skin of the Banana, it combines the water with the potassium of the banana on impact, causing it to explode. This is the only _technically_ tier 0 weapon and is made with gunpowder and bananas. It has a blast radius of _MORE THAN THE "TIER ONE" BOMB_.
+Due to an injection of water laced with Banana Powder into the skin of the Awakened Banana and then _really_ covered in tnt, it combines the water with the potassium and strength of the Awakened Banana on impact, causing it to explode. This is the only _technically_ tier 0 weapon and is made with gunpowder and bananas. It has a blast radius of _MORE THAN THE "TIER ONE" BOMB_.
 
 ![](https://imgur.com/4sZMMgP.png)
