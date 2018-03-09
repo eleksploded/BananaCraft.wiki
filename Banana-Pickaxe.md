@@ -1,1 +1,1 @@
-TIS A PICKAXE. You make it like a normal pickaxe with [Reinforced Bananas](https://github.com/pikachu923/BananaCraft/wiki/Reinforced-Banana). It has a efficiency of 7 and a durability of 700
+TIS' A PICKAXE. You make it like a normal pickaxe with [Reinforced Bananas](https://github.com/pikachu923/BananaCraft/wiki/Reinforced-Banana). It has a efficiency of 7 and a durability of 700
