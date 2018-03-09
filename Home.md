@@ -1,6 +1,6 @@
 ## Welcome to the BananaCraft wiki!
 
-This wiki is maintained by bot SpringTreep and IAmAnAvacado. Email Spring if you need help with the wiki (not the code, they don't understand that, only Eleksploded knows his messy code). SpringTreep@gmail.com       
+This wiki is maintained by IAmAnAvacado and Eleksploded. If you need help with either the wiki or code join our [discord server](https://discord.gg/8rNczXV). _We stream sometimes and boast a community of... 12... I guess._
         
 Sorry that the Wiki is not completely up-to-date. We are working to change that.               
 
