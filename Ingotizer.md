@@ -4,4 +4,4 @@ _P.S. Gold has not been added as of DEV20_
 
 ![](http://i.imgur.com/fieY3BO.png)
 
-![](https://imgur.com/a/Xduqc)
+![](https://imgur.com/zpEZftB.png)
