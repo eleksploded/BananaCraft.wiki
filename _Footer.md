@@ -1,1 +1,1 @@
-### **Don't just read about it! Get our mod** [**here**](https://goo.gl/QP4kaq)
+### **Don't just read about it! Get our mod** [**here**](https://goo.gl/QP4kaq).
