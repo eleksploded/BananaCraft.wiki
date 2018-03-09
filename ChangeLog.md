@@ -1,4 +1,9 @@
-_Welcome to the Changelog, All notes are italicized, Enjoy!_          
+_Welcome to the Changelog, All notes are italicized, Enjoy!_         
+## Dev 20F
+* Fixed localization of the Corrupt Block
+* Banana Bomb recipies are now rotatable
+* Updated a few textures (_Thanks to IAmAnAvacado_)
+ 
 ## Dev 20E
 * _All the bugs_
 * Banana leaves no longer decay on banana logs
