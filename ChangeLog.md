@@ -1,4 +1,8 @@
 _Welcome to the Changelog, All notes are italicized, Enjoy!_          
+## Dev 20E
+* _All the bugs_
+* Banana leaves no longer decay on banana logs
+
 ## Dev20D
 * Fixed the rendering of leaves
 * Fixed the drops of leaves _(That might of been in Dev20C, not sure)_
