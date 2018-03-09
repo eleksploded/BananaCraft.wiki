@@ -2,6 +2,6 @@
 
 This wiki is maintained by IAmAnAvacado and Eleksploded. If you need help with either the wiki or code join our [discord server](https://discord.gg/8rNczXV). _We stream sometimes and boast a community of... 12... I guess._
         
-Sorry that the Wiki is not completely up-to-date. We are working to change that. _we move sloooooow_               
+Sorry that the Wiki is not completely up-to-date. We are working to change that. _we move sloooooow_.              
 
-BananaCraft currently only supports 1.7.10 and is being ported to 1.10.2, but plans are subject to change in the future. 
+BananaCraft currently only supports 1.7.10 and is being ported to 1.10.2, but plans are subject to change in the future. _{insert another joke italics message}_
