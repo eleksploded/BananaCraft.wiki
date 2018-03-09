@@ -1,3 +1,5 @@
-This is an essential component for making all the armor within the mod. The ingotizer uses one iron ingot to make an infused ingot (reinforced and awakened bananas make two ingots while cursed fragment only makes one). Iron blocks goes through 9 processes.
+This is an essential component for making all the armor within the mod. The ingotizer uses iron or gold ingots as fuel (gold is stronger) to smelt your banana type of choice.
+
+P.S. Gold has not been added as of DEV20A-?
 
 ![](http://i.imgur.com/fieY3BO.png)
