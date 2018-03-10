@@ -1,1 +1,1 @@
-The orb of divers. The Water Orb constantly gives you Water Breathing and lasts for 2 seconds once removed from your inventory. It looses roughly 1 durability every 10 seconds, and has 300 durability.
+The orb of divers. The Water Orb constantly gives you Water Breathing and lasts for 2 seconds once removed from your inventory. It looses roughly 1 durability every 10 seconds, and has 300 durability total.
