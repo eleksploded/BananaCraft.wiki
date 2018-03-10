@@ -1,1 +1,1 @@
-A yellow creeper that is found in the [Banana Biome](https://github.com/pikachu923/BananaCraft/wiki/Banana-Biome) and is not very common. It currently drops gunpowder, it will be changed to Banana Powder when it's added.
+A yellow creeper that is found in the Banana Biome and is not very common. It drops banana powder. It is good at destroying your stuff without you knowing. 
