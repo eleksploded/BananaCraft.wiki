@@ -1,1 +1,1 @@
-Banana nuggets are dropped by Banana Stone. One is dropped per Banana Stone block. They can be used to make Bananas and maybe more in the future.
+Banana nuggets are dropped by Banana Stone. One is dropped per Banana Stone block. They can be used to make Bananas. _(and possibly more in the future)_
