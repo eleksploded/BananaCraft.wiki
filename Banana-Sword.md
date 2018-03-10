@@ -1,1 +1,1 @@
-TIS' A SWORD. It is made like a normal sword but with [Reinforced Bananas](https://github.com/pikachu923/BananaCraft/wiki/Reinforced-Banana). It is slightly better than Iron.
+TIS' A SWORD. It is made like a normal sword but with Reinforced Banana. It is slightly better than Iron.
