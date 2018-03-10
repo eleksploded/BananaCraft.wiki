@@ -1,1 +1,1 @@
-The Banana Tree can be found in the Banana Biome and is made of Banana Leaves and Banana Logs (Banana Leaves drop normal saplings, not Banana Tree Sapling curently).
+The Banana Tree can be found in the Banana Biome and is made of Banana Leaves and Banana Logs.
