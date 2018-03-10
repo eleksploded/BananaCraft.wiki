@@ -1,1 +1,1 @@
-This biome's surface is made completely out of [Banana Grass](https://github.com/pikachu923/BananaCraft/wiki/Banana-Grass) and is the only place where the [Banana Creepers](https://github.com/pikachu923/BananaCraft/wiki/Banana-Creeper) spawns. It will soon have a greater amount of [Banana Ore](https://github.com/pikachu923/BananaCraft/wiki/Banana-Ore).
+This biome's surface is made completely out of Banana Grass and has banana trees for your building and crafting needs. It is the only place where the Banana Creeper spawns. 
