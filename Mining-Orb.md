@@ -1,1 +1,1 @@
-The perfect orb for miners. The Mining Orb constantly gives you Haste and lasts for 2 seconds once removed from your inventory. it degenerates at about 1 durability every 10 seconds, and has 300 durability.
+The orb for miners. The Mining Orb constantly gives you Haste and lasts for 2 seconds once removed from your inventory. It looses roughly 1 durability every 10 seconds, and has 300 durability total.
