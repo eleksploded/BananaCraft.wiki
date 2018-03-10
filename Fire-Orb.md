@@ -1,1 +1,1 @@
-The orb for pyromaniacs. The Fire Orb constantly gives you Fire Resistance and lasts for 2 seconds once removed from your inventory. it degenerates at about 1 durability every 10 seconds, and has 300 durability.
+The orb for pyromaniacs. The Fire Orb constantly gives you Fire Resistance and lasts for 2 seconds once removed from your inventory. It looses roughly 1 durability every 10 seconds, and has 300 durability total.
