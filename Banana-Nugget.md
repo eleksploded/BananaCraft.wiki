@@ -1,1 +1,1 @@
-Banana nuggets are dropped by [Banana stone](https://github.com/pikachu923/BananaCraft/wiki/Banana-Stone). One is dropped per Banana Stone Block They are used to make [Bananas](https://github.com/pikachu923/BananaCraft/wiki/Banana) and maybe more in the future.
+Banana nuggets are dropped by Banana Stone. One is dropped per Banana Stone block. They can be used to make Bananas and maybe more in the future.
