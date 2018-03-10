@@ -2,4 +2,3 @@ The Banana is the Building block of the entire BananaCraft mod. It can be obtain
 
 ![](http://i.imgur.com/P4Kn9Pn.png)
 ![](http://i.imgur.com/lUKrzFo.png)
-![](http://i.imgur.com/yt3vPXr.png)
