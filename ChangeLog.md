@@ -1,7 +1,13 @@
 _Welcome to the Changelog, All notes are italicized, Enjoy!_         
+## Dev21
+* Added the "Ritual of Corrupt Bargaining"
+* Removed the corrupt core Item
+* Added the Corrupt Core Block _(For the Ritual)_
+* More Textures _(Thanks to IAmAnAvacado)_
+
 ## Dev 20F
 * Fixed localization of the Corrupt Block
-* Banana Bomb recipies are now rotatable
+* Banana Bomb recipes are now rotatable
 * Updated a few textures (_Thanks to IAmAnAvacado_)
  
 ## Dev 20E
