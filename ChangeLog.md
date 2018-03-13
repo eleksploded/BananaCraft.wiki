@@ -1,7 +1,7 @@
 _Welcome to the Changelog, All notes are italicized, Enjoy!_         
 ## Dev21
 * Added the "Ritual of Corrupt Bargaining"
-* Removed the corrupt core Item
+* Removed the Corrupt Core Item
 * Added the Corrupt Core Block _(For the Ritual)_
 * More Textures _(Thanks to IAmAnAvacado)_
 
