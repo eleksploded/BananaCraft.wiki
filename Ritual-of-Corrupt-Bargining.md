@@ -1,1 +1,3 @@
-Tmp
+The Ritual of Corrupt Bargaining is someone harnessing the inherent power of the Corrupt Core and the material values of Gold and Diamond blocks. It infuses the power of bananas with these material values to transmute 4 Awakened Banana Blocks into 4 Corrupt Banana Blocks. 4 Banana Blocks are placed at the top of the transmutation pillars to prevent the excess energy from escaping and destroying the world around it. 
+
+![](https://i.imgur.com/3LbHFVf.png)
