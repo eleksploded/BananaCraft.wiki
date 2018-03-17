@@ -1,4 +1,8 @@
-_Welcome to the Changelog, All notes are italicized, Enjoy!_         
+_Welcome to the Changelog, All notes are italicized, Enjoy!_    
+## Dev21B
+* Fixed spawning of Banana Boss on servers
+* Changed recipe for Banana Gun
+     
 ## Dev21
 * Added the "Ritual of Corrupt Bargaining"
 * Removed the Corrupt Core Item
