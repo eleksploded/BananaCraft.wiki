@@ -2,7 +2,7 @@ _Welcome to the Changelog, All notes are italicized, Enjoy!_
 ## Dev22 - Boss Changes
 * Slightly rewrote the Banana Boss code
 * Banana Boss now begins using fireballs at half health instead of melee
-* Boss now does more damage _(15 -> 20)_
+* Boss now does more damage _(15 -> 20; He will now one-shot you)_
 * Banana Grass now breaks like Grass
 
 ## Dev21B
