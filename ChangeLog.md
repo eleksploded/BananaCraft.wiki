@@ -2,6 +2,7 @@ _Welcome to the Changelog, All notes are italicized, Enjoy!_
 ## Dev22B
 * Fixed localization of Corrupt Core
 * Fixed Recipe for Corrupt Bananas
+* It's possible to burn out the Banana from Banana Sticks _(In a furnace)_
 
 ## Dev22 - Boss Changes
 * Slightly rewrote the Banana Boss code
