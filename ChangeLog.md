@@ -1,4 +1,8 @@
 _Welcome to the Changelog, All notes are italicized, Enjoy!_    
+## Dev22B
+* Fixed localization of Corrupt Core
+* Fixed Recipe for Corrupt Bananas
+
 ## Dev22 - Boss Changes
 * Slightly rewrote the Banana Boss code
 * Banana Boss now begins using fireballs at half health instead of melee
