@@ -1,4 +1,7 @@
 _Welcome to the Changelog, All notes are italicized, Enjoy!_    
+## Dev22C
+* Fixed a crash when crafting the Corrupt Armor
+
 ## Dev22B
 * Fixed localization of Corrupt Core
 * Fixed Recipe for Corrupt Bananas
