@@ -1,4 +1,9 @@
 _Welcome to the Changelog, All notes are italicized, Enjoy!_    
+## Purified Update _(WIP)_
+* Banana Creeper Fuse now random
+* Boss Fireballs more powerful _(Wither regardless of Difficulty, life-tapping)_
+* More to come
+
 ## Dev22C
 * Fixed a crash when crafting the Corrupt Armor
 
