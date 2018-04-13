@@ -2,6 +2,7 @@ _Welcome to the Changelog, All notes are italicized, Enjoy!_
 ## Dev23 - Purified Update _(WIP)_
 * Banana Creeper Fuse now random
 * Boss Fireballs more powerful _(Wither regardless of Difficulty, life-tapping)_
+* Fixed a bug pertaining to armor effects
 * More to come
 
 ## Dev22C
