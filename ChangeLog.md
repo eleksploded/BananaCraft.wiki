@@ -5,6 +5,7 @@ _Welcome to the Changelog, All notes are italicized, Enjoy!_
 * Fixed a bug pertaining to armor effects
 * Purified Ender Pearl
 * Purified Armor
+* Purified Tools
 * Code Reworking _(Not that Important but, meh)_
 * More to come
 
