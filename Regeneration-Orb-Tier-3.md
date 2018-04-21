@@ -1,1 +1,1 @@
-The orb for _literal cold blooded Minecraft killers._ The Regeneration Orb constantly gives you Regeneration IV and lasts for 2 seconds once removed from your inventory. It looses roughly 1 durability every 20 seconds, and has 256 durability total.
+The orb for _literal cold blooded Minecraft killers._ The Regeneration Orb constantly gives you Regeneration III and lasts for 2 seconds once removed from your inventory. It looses roughly 1 durability every 20 seconds, and has 256 durability total.
