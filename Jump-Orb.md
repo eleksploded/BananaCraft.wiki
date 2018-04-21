@@ -1,1 +1,1 @@
-Want to be a rabbit? The Jump Orb constantly gives you Jump Boost and lasts for 2 seconds once removed from your inventory. It looses roughly 1 durability every 10 seconds, and has 300 durability total.
+Want to be a rabbit? The Jump Orb constantly gives you Jump Boost I and lasts for 2 seconds once removed from your inventory. It looses roughly 1 durability every 10 seconds, and has 3256 durability total.
