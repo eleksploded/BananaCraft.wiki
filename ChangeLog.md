@@ -4,6 +4,7 @@ _Welcome to the Changelog, All notes are italicized, Enjoy!_
 * Boss Fireballs more powerful _(Wither regardless of Difficulty, life-tapping)_
 * Fixed a bug pertaining to armor effects
 * Purified Ender Pearl
+* Purified Ingot
 * Purified Armor
 * Purified Tools
 * Code Reworking _(Not that Important but, meh)_
