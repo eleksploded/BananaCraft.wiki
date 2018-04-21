@@ -8,7 +8,7 @@ _Welcome to the Changelog, All notes are italicized, Enjoy!_
 * Purified Tools
 * Code Reworking _(Not that Important but, meh)_
 * Regen Orb Tier 3 gives Regen 3, not 4
-* Jump Gem now stacks with Awakened Armor Jump buff
+* Jump Gem now stacks with Awakened Armor Jump Boost buff
 * More to come
 
 ## Dev22C
