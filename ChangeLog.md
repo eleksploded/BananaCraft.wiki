@@ -7,6 +7,7 @@ _Welcome to the Changelog, All notes are italicized, Enjoy!_
 * Purified Armor
 * Purified Tools
 * Code Reworking _(Not that Important but, meh)_
+* Regen Orb Tier 3 gives Regen 3, not 4
 * More to come
 
 ## Dev22C
