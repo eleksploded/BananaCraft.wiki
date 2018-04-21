@@ -25,7 +25,8 @@ Other Stuff is the stuff that doesn't fall into any of the other Banana Craft ti
 [Banana Trees](https://github.com/pikachu923/BananaCraft/wiki/Banana-Trees)
 
 ## Orbs
-[Regeneration Orb](https://github.com/pikachu923/BananaCraft/wiki/Regeneration-Orb)  
+[Regeneration Orb](https://github.com/pikachu923/BananaCraft/wiki/Regeneration-Orb)
+[Regeneration Orb Tier 2](https://github.com/pikachu923/BananaCraft/wiki/Regeneration-Orb-Tier-2)    
 [Strength Orb](https://github.com/pikachu923/BananaCraft/wiki/Strength-Orb)  
 [Jump Orb](https://github.com/pikachu923/BananaCraft/wiki/Jump-Orb)  
 [Water Orb](https://github.com/pikachu923/BananaCraft/wiki/Water-Orb)  
