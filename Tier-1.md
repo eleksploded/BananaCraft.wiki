@@ -1,7 +1,7 @@
 This tier is for the items that are obtained through the Reinforced Banana. This tier is slightly better than Iron tools but diamond it still better.     
 ## Items
 [Reinforced Banana](https://github.com/pikachu923/BananaCraft/wiki/Reinforced-Banana)       
-[Reinforced Ingot](https://github.com/pikachu923/BananaCraft/wiki/Reinforced-Ingot)         
+[Banana Ingot](https://github.com/pikachu923/BananaCraft/wiki/Banana-Ingot)         
 [Banana Life Core](https://github.com/pikachu923/BananaCraft/wiki/Banana-Life-Core)
 
 ## Tools
