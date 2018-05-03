@@ -1,0 +1,1 @@
+TIS' A PAIR OF BOOTS. You craft it like normal boots using Awakened Ingots. It has a protection of 5 and a durability of 507.
