@@ -1,0 +1,1 @@
+TIS' A CHESTPLATE. You craft it like a normal chestplate using Awakened Ingots. It has a protection of 10 and a durability of 624.
