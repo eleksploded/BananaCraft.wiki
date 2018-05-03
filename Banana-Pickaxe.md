@@ -1,1 +1,1 @@
-TIS' A PICKAXE. You make it like a normal pickaxe with Reinforced Bananas. It has a efficiency of 7 and a durability of 700
+TIS' A PICKAXE. You make it like a normal pickaxe with Reinforced Bananas. It has an efficiency of 7 and a durability of 700.
