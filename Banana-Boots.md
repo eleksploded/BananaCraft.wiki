@@ -1,0 +1,1 @@
+TIS' A PAIR OF BOOTS. You craft it like normal boots using Reinforced Bananas. It has a protection of 3 and a durability of 494.
