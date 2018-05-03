@@ -1,0 +1,1 @@
+TIS' A PAIR OF LEGGINGS. You craft it like normal leggings using Awakened Ingots. It has a protection of 8 and a durability of 585.
