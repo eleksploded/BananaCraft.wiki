@@ -1,0 +1,1 @@
+TIS' A HELMET. You craft it like a normal helmet using Awakened Ingots. It has a protection of 5 and a durability of 429.
