@@ -15,7 +15,8 @@ This tier is for the items that are obtained through the Reinforced Banana. This
 [Banana Bomb Tier 1](https://github.com/pikachu923/BananaCraft/wiki/Banana-Bomb-Tier-1)
 
 ## Armor
-[Banana Chestplate](https://github.com/pikachu923/BananaCraft/wiki/Banana-Chestplate)
+[Banana Chestplate](https://github.com/pikachu923/BananaCraft/wiki/Banana-Chestplate)            
+[Banana Helmet] (https://github.com/pikachu923/BananaCraft/wiki/Banana-Helmet)
 
 ## Block
 [Ingotizer](https://github.com/pikachu923/BananaCraft/wiki/Ingotizer)
