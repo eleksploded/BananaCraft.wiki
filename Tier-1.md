@@ -4,6 +4,9 @@ This tier is for the items that are obtained through the Reinforced Banana. This
 [Banana Ingot](https://github.com/pikachu923/BananaCraft/wiki/Banana-Ingot)         
 [Banana Life Core](https://github.com/pikachu923/BananaCraft/wiki/Banana-Life-Core)
 
+## Block
+[Ingotizer](https://github.com/pikachu923/BananaCraft/wiki/Ingotizer)
+
 ## Tools
 [Banana Pickaxe](http://github.com/pikachu923/BananaCraft/wiki/Banana-Pickaxe)                              
 [Banana Axe](http://github.com/pikachu923/BananaCraft/wiki/Banana-Axe)                
@@ -20,5 +23,3 @@ This tier is for the items that are obtained through the Reinforced Banana. This
 [Banana Leggings](https://github.com/pikachu923/BananaCraft/wiki/Banana-Leggings)       
 [Banana Boots](https://github.com/pikachu923/BananaCraft/wiki/Banana-Boots)
 
-## Block
-[Ingotizer](https://github.com/pikachu923/BananaCraft/wiki/Ingotizer)
