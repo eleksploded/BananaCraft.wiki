@@ -15,8 +15,8 @@ Tier 2, Also known as the Awakened Tier, is the first tier better than diamond. 
 [Banana Bomb Tier 2](https://github.com/pikachu923/BananaCraft/wiki/Banana-Bomb-Tier-2)
 
 ## Armor
-[Awakened Helmet](https://github.com/pikachu923/BananaCraft/wiki/Awakened-Helmet)
-[Awakened Chestplate](https://github.com/pikachu923/BananaCraft/wiki/Awakened-Chestplate)
-[Awakened Leggings](https://github.com/pikachu923/BananaCraft/wiki/Awakened-Leggings)
-[Awakened Boots](https://github.com/pikachu923/BananaCraft/wiki/Awakened-Boots)
+[Awakened Helmet](https://github.com/pikachu923/BananaCraft/wiki/Awakened-Helmet)          
+[Awakened Chestplate](https://github.com/pikachu923/BananaCraft/wiki/Awakened-Chestplate)        
+[Awakened Leggings](https://github.com/pikachu923/BananaCraft/wiki/Awakened-Leggings)             
+[Awakened Boots](https://github.com/pikachu923/BananaCraft/wiki/Awakened-Boots)             
 
