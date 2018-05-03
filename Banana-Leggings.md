@@ -1,0 +1,1 @@
+TIS' A PAIR OF LEGGINGS. You craft it like normal leggings using Reinforced Bananas. It has a protection of 5 and a durability of 570.
