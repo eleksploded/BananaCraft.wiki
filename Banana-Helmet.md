@@ -1,0 +1,1 @@
+TIS' A HELMET. You craft it like a normal helmet using Reinforced Bananas. It has a protection of 3 and a durability of 418. 
