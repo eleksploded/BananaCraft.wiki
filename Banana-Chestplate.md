@@ -1,0 +1,1 @@
+TIS' A CHESTPLATE. You craft it like a normal chestplate using Reinforced Bananas. It has a protection of 7 and a durability of 608.
