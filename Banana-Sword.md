@@ -1,1 +1,1 @@
-TIS' A SWORD. It is made like a normal sword but with Reinforced Banana. It is slightly better than Iron.
+TIS' A SWORD. It is made like a normal sword but with Reinforced Banana. It is slightly stronger than Iron with a durability of 700.
