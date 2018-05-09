@@ -1,6 +1,29 @@
+## Items
+[Corrupt Banana]()             
+[Corrupt Ingot]()              
+Corrupt Fragment]()                 
+
+## Blocks
+[Corrupt Block]()             
+
+## Tools
+[Corrupt Pickaxe]()            
+[Corrupt Shovel]()            
+[Corrupt Axe]()                
+[Corrupt Hoe]()             
+
 ## Combat
-[Banana Bomb Tier 3](https://github.com/pikachu923/BananaCraft/wiki/Banana-Bomb-Tier-3)    
+[Corrupt Sword]()                      
+[Banana Bomb Tier 3](https://github.com/pikachu923/BananaCraft/wiki/Banana-Bomb-Tier-3) 
+
+## Armor
+[Corrupt Helmet]()                        
+[Corrupt Chestplate]()                                  
+[Corrupt Leggings]()                            
+[Corrupt Boots]()                   
+   
 ## Entities
 [Banana Boss](https://github.com/pikachu923/BananaCraft/wiki/Banana-Boss)      
+
 ## Other
 [Ritual of Corrupt Bargining](https://github.com/pikachu923/BananaCraft/wiki/Ritual-of-Corrupt-Bargining)      
