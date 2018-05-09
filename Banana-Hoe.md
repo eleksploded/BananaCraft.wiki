@@ -1,1 +1,1 @@
-TIS' A HOE. It is made like a normal hoe with Reinforced Bananas. What more do you want.
+TIS' A HOE. It is made like a normal hoe with Reinforced Bananas. It has a durability of 700.
