@@ -1,0 +1,1 @@
+TIS' A HOE. You make it like a normal hoe with Awakened Bananas and Banana Sticks. It has a durability of 2222.
