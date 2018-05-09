@@ -1,0 +1,1 @@
+TIS' A SHOVEL. You make it like a normal shovel with Awakened Bananas and Banana Sticks. It has an efficiency of 10 and a durability of 2222.
