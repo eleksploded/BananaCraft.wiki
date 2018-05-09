@@ -1,4 +1,4 @@
-This page is still (very much so) a work in process.
+This page is still (very much so) a work in process. And is also not in the game yet (wait for Dev23).
 ## Items
 [Purified Banana]()             
 [Purified Ingot]()              
