@@ -1,4 +1,4 @@
-This page is still (very much so) a work in process. And is also not in the game yet (wait for Dev23).
+Tier 4 is not yet implemented. This page is still (very much so) a work in process.
 ## Items
 [Purified Banana]()             
 [Purified Ingot]()              
