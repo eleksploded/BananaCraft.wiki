@@ -1,0 +1,1 @@
+TIS' A SWORD. You make it like a normal sword with Awakened Bananas and Banana Sticks. It is much stronger than diamond and a durability of 2222.
