@@ -1,6 +1,9 @@
 _Welcome to the Changelog, All notes are italicized, Enjoy!_    
 ## Dev23 - Purified Update _(WIP)_
 * Banana Creeper Fuse now random
+* Banana Creeper spawn in large packs
+* Banana Dirt breaks faster
+* Banana Logs now act like logs
 * Boss Fireballs more powerful _(Wither regardless of Difficulty, life-tapping)_
 * Fixed a bug pertaining to armor effects
 * Purified Ender Pearl
