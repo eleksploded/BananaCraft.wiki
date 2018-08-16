@@ -1,0 +1,1 @@
+The Corrupt Banana is the first basic crafting material of Tier 3. You craft it by placing a corrupt banana into a crafting table. 
