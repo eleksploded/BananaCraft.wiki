@@ -2,6 +2,7 @@ _Welcome to the Changelog, All notes are italicized, Enjoy!_
 ## Dev23 - Purified Update _(WIP)_
 * Banana Creeper Fuse now random
 * Banana Creeper spawn in large packs
+* Banana Creeper doesn't run from Ocelot
 * Banana Dirt breaks faster
 * Banana Logs now act like logs
 * Banana Biome less common
