@@ -1,7 +1,7 @@
 This page is still (very much so) a work in process.
 ## Items
 [Corrupt Banana](https://github.com/eleksploded/BananaCraft/wiki/Corrupt-Banana)             
-[Corrupt Ingot]()              
+[Corrupt Ingot](https://github.com/eleksploded/BananaCraft/wiki/Corrupt-Ingot)              
 [Corrupt Fragment]()                 
 
 ## Blocks
