@@ -1,4 +1,7 @@
 _Welcome to the Changelog, All notes are italicized, Enjoy!_    
+## Dev___
+* Purified Ender Pearl can be used in creative mode
+
 ## Dev23 - Purified Update
 * Banana Creeper Fuse now random
 * Banana Creeper spawn in large packs
