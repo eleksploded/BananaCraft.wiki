@@ -38,7 +38,7 @@ _Welcome to the Changelog, All notes are italicized, Enjoy!_
 * Changed recipe for Banana Gun
      
 ## Dev21 - _Ritual!_
-* Added the "Ritual of Corrupt Bargaining"
+* Added the "[Ritual of Corrupt Bargining](https://github.com/eleksploded/BananaCraft/wiki/Ritual-of-Corrupt-Bargining)"
 * Removed the Corrupt Core Item
 * Added the Corrupt Core Block _(For the Ritual)_
 * More Textures _(Thanks to IAmAnAvacado)_
