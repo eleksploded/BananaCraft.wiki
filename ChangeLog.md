@@ -18,7 +18,6 @@ _Welcome to the Changelog, All notes are italicized, Enjoy!_
 * Regen Orb Tier 3 gives Regen 3, not 4
 * Jump Gem now stacks with Awakened Armor Jump Boost buff
 * Minor wording changes
-* More to come
 
 ## Dev22C
 * Fixed a crash when crafting the Corrupt Armor
