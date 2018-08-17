@@ -1,6 +1,7 @@
 _Welcome to the Changelog, All notes are italicized, Enjoy!_    
 ## Dev___ _(WIP)_
 * Purified Ender Pearl can be used in creative mode
+* Purified Ender Pearl causes firey explosion without purified armor
 
 ## Dev23 - Purified Update
 * Banana Creeper Fuse now random
