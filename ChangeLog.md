@@ -1,5 +1,5 @@
 _Welcome to the Changelog, All notes are italicized, Enjoy!_    
-## Dev23 - Purified Update _(WIP)_
+## Dev23 - Purified Update
 * Banana Creeper Fuse now random
 * Banana Creeper spawn in large packs
 * Banana Creeper doesn't run from Ocelot
