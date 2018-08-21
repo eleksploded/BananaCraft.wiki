@@ -5,7 +5,7 @@ This page is still (very much so) a work in process.
 [Corrupt Fragment](https://github.com/eleksploded/BananaCraft/wiki/Corrupt-Fragment)                 
 
 ## Blocks
-[Corrupt Block]()             
+[Corrupt Block](https://github.com/eleksploded/BananaCraft/wiki/Corrupt-Block)             
 
 ## Tools
 [Corrupt Pickaxe]()            
