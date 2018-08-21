@@ -1,0 +1,1 @@
+This is the first building block of Tier 3. It can be attained through The Ritual of Corrupt Bargaining. (Or with 9 corrupt bananas)
