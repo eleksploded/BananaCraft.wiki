@@ -1,1 +1,1 @@
-TIS' AN AXE. You make it like a normal ax with Corrupt Bananas. It has an efficiency of X and a durability of X.
+TIS' AN AXE. You make it like a normal ax with Corrupt Bananas and Banana Sticks. It has an efficiency of X and a durability of X.
