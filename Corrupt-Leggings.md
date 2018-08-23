@@ -1,0 +1,1 @@
+TIS' A PAIR OF LEGGINGS. You craft it like normal leggings using Corrupt Ingots. It has a protection of X and a durability of X.
