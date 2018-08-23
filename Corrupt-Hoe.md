@@ -1,0 +1,1 @@
+TIS' A HOE. You make it like a normal hoe with Corrupt Banana. It has a durability of X.
