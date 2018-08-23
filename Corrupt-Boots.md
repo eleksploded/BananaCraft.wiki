@@ -1,0 +1,1 @@
+TIS' A PAIR OF BOOTS. You craft it like normal boots using Corrupt Ingots. It has a protection of X and a durability of X.
