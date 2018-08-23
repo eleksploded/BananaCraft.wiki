@@ -1,0 +1,1 @@
+TIS' A PICKAXE. You make it like a normal pickaxe with Corrupt Bananas. It has an efficiency of X and a durability of X.
