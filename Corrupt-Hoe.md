@@ -1,1 +1,1 @@
-TIS' A HOE. You make it like a normal hoe with Corrupt Banana. It has a durability of X.
+TIS' A HOE. You make it like a normal hoe with Corrupt Banana and Banana Sticks. It has a durability of X.
