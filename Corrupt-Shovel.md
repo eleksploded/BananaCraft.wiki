@@ -1,0 +1,1 @@
+TIS' A SHOVEL. You make it like a normal shovel with Corrupt Bananas. It has an efficiency of X and a durability of X.
