@@ -14,7 +14,7 @@ This page is still (very much so) a work in process.
 [Corrupt Hoe](https://github.com/eleksploded/BananaCraft/wiki/Corrupt-Hoe)             
 
 ## Combat
-[Corrupt Sword]()                      
+[Corrupt Sword](https://github.com/eleksploded/BananaCraft/wiki/Corrupt-Sword)                      
 [Banana Bomb Tier 3](https://github.com/pikachu923/BananaCraft/wiki/Banana-Bomb-Tier-3) 
 
 ## Armor
