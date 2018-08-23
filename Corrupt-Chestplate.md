@@ -1,0 +1,1 @@
+TIS' A CHESTPLATE. You craft it like a normal chestplate using Corrupt Ingots. It has a protection of X and a durability of X.
