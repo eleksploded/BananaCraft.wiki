@@ -11,7 +11,7 @@ This page is still (very much so) a work in process.
 [Corrupt Pickaxe](https://github.com/eleksploded/BananaCraft/wiki/Corrupt-Pickaxe)            
 [Corrupt Shovel](https://github.com/eleksploded/BananaCraft/wiki/Corrupt-Shovel)            
 [Corrupt Axe](https://github.com/eleksploded/BananaCraft/wiki/Corrupt-Axe)                
-[Corrupt Hoe]()             
+[Corrupt Hoe](https://github.com/eleksploded/BananaCraft/wiki/Corrupt-Hoe)             
 
 ## Combat
 [Corrupt Sword]()                      
