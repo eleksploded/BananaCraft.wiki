@@ -10,7 +10,7 @@ This page is still (very much so) a work in process.
 ## Tools
 [Corrupt Pickaxe](https://github.com/eleksploded/BananaCraft/wiki/Corrupt-Pickaxe)            
 [Corrupt Shovel](https://github.com/eleksploded/BananaCraft/wiki/Corrupt-Shovel)            
-[Corrupt Axe]()                
+[Corrupt Axe](https://github.com/eleksploded/BananaCraft/wiki/Corrupt-Axe)                
 [Corrupt Hoe]()             
 
 ## Combat
