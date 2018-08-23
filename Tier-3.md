@@ -18,10 +18,10 @@ This page is still (very much so) a work in process.
 [Banana Bomb Tier 3](https://github.com/pikachu923/BananaCraft/wiki/Banana-Bomb-Tier-3) 
 
 ## Armor
-[Corrupt Helmet]()                        
-[Corrupt Chestplate]()                                  
-[Corrupt Leggings]()                            
-[Corrupt Boots]()                   
+[Corrupt Helmet](https://github.com/eleksploded/BananaCraft/wiki/Corrupt-Helmet)                        
+[Corrupt Chestplate](https://github.com/eleksploded/BananaCraft/wiki/Corrupt-Chestplate)                                  
+[Corrupt Leggings](https://github.com/eleksploded/BananaCraft/wiki/Corrupt-Leggings)                            
+[Corrupt Boots](https://github.com/eleksploded/BananaCraft/wiki/Corrupt-Boots)                   
    
 ## Entities
 [Banana Boss](https://github.com/pikachu923/BananaCraft/wiki/Banana-Boss)      
