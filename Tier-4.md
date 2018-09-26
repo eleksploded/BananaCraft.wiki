@@ -1,4 +1,4 @@
-Tier 4 is not yet implemented. This page is still (very much so) a work in process.
+Tier 4 is very recently implemented. This page is still a HUGE work in process.
 ## Items
 [Purified Banana]()             
 [Purified Ingot]()              
