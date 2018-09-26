@@ -2,7 +2,8 @@ Tier 4 is very recently implemented. This page is still a HUGE work in process.
 ## Items
 [Purified Banana]()             
 [Purified Ingot]()              
-[Purified Fragment]()                 
+[Purified Fragment]()  
+[Purified Ender Pearl]()                     
 
 ## Blocks
 [Purified Block]()             
