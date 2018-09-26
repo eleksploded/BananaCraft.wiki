@@ -1,1 +1,1 @@
-A yellow creeper that is found in the Banana Biome and is not very common. It drops banana powder. It dos not fizz up and has a random fuse time, making it entirely terrifying to encounter.
+A yellow creeper that is found in the Banana Biome and is not very common. It drops banana powder. It does not fizz up, has a random fuse time, and does not flee from ocelots. making it entirely terrifying to encounter.
