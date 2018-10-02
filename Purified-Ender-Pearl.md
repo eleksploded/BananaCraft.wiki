@@ -1,0 +1,1 @@
+It is crafted using 4 Purified Bananas, 4 Ender Pearls, and a Purifier. This is a reusable Ender Pearl, however, you take damage from it and explode if you don't have a full set of Purified Armor. 
