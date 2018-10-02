@@ -1,11 +1,8 @@
-Tier 4 is very recently implemented. This page is still a HUGE work in process.
+Tier 4 is very recently implemented. This page is still a work in process.
 ## Items
 [Purified Banana](https://github.com/eleksploded/BananaCraft/wiki/Purified-Banana)             
 [Purified Ingot](https://github.com/eleksploded/BananaCraft/wiki/Purified-Ingot)              
-[Purified Ender Pearl](https://github.com/eleksploded/BananaCraft/wiki/Purified-Ender-Pearl)                     
-
-## Blocks
-[Purified Block]()             
+[Purified Ender Pearl](https://github.com/eleksploded/BananaCraft/wiki/Purified-Ender-Pearl)                                 
 
 ## Tools
 [Purified Pickaxe]()            
