@@ -1,0 +1,1 @@
+This is another crafting material. It is used for crafting armor. It is made by placing a Purified Banana into an Ingotizer using iron or gold as fuel.
