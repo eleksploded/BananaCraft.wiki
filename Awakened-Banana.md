@@ -1,1 +1,1 @@
-Ther Awakened Banana is the main crafting material for Tier 2. You craft it by placing a banana block into a crafting table. 
+The Awakened Banana is the main crafting material for Tier 2. You craft it by placing a banana block into a crafting table. 
