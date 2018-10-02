@@ -1,0 +1,1 @@
+The Purified Banana is the first basic crafting material of Tier 4. You craft it by placing a corrupt banana and a purifier into a crafting table. 
